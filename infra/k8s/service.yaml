@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: awesome-gauri-7c0cbaf005-srv
+spec:
+  selector:
+    app: awesome-gauri-7c0cbaf005
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
